@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1076" viewBox="0 0 720 1076">
+<defs><linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F7FAFF"/><stop offset="100%" stop-color="#FFFFFF"/></linearGradient>
+<marker id="ah-req" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.2,5 L0.5,9.2 L3.2,5 Z" fill="#146ACD"/></marker>
+<marker id="ah-resp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.2,5 L0.5,9.2 L3.2,5 Z" fill="#647990"/></marker>
+<marker id="ah-ack" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0.5,0.8 L9.2,5 L0.5,9.2 L3.2,5 Z" fill="#2E8B57"/></marker>
+</defs>
+<rect x="0" y="0" width="720" height="1076" rx="20" fill="url(#bgGrad)"/>
+<line x1="205" y1="120" x2="205" y2="1052" stroke="#9FB3C8" stroke-width="2.5" stroke-dasharray="7 7"/>
+<line x1="515" y1="120" x2="515" y2="1052" stroke="#9FB3C8" stroke-width="2.5" stroke-dasharray="7 7"/>
+<line x1="205" y1="326.0" x2="58" y2="326.0" stroke="#146ACD" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="205" y1="917.0" x2="58" y2="917.0" stroke="#D93025" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="51" y="326.0" width="14" height="591.0" rx="4" fill="#D6E6FA" stroke="#146ACD" stroke-width="2"/>
+<circle cx="205" cy="326.0" r="5.5" fill="#146ACD"/>
+<circle cx="205" cy="917.0" r="5.5" fill="#D93025"/>
+<rect x="47" y="914.0" width="22" height="6" rx="3" fill="#D93025"/>
+<text x="32" y="621.5" font-family="'Noto Sans CJK JP', 'IPAPGothic', sans-serif" font-size="26" font-weight="700" fill="#146ACD" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 32 621.5)">15秒監視</text>
+<rect x="69.0" y="27" width="272" height="96" rx="20" fill="#9FB3C8" opacity="0.18"/>
+<rect x="69.0" y="24" width="272" height="96" rx="20" fill="#FFFFFF" stroke="#D5DFEB" stroke-width="1.5"/>
+<text x="205.0" y="64.0" font-family="'Noto Sans CJK JP', 'IPAPGothic', sans-serif" font-size="30" font-weight="700" fill="#192A40" text-anchor="middle">データ送信側</text>
+<text x="205.0" y="100.0" font-family="'Noto Sans CJK JP', 'IPAPGothic', sans-serif" font-size="22" font-weight="normal" fill="#61738A" text-anchor="middle">接続側（Central）</text>
+<rect x="379.0" y="27" width="272" height="96" rx="20" fill="#9FB3C8" opacity="0.18"/>
+<rect x="379.0" y="24" width="272" height="96" rx="20" fill="#FFFFFF" stroke="#D5DFEB" stroke-width="1.5"/>
+<text x="515.0" y="64.0" font-family="'Noto Sans CJK JP', 'IPAPGothic', sans-serif" font-size="30" font-weight="700" fill="#192A40" text-anchor="middle">データ受信側</text>
+<text x="515.0" y="100.0" font-family="'Noto Sans CJK JP', 'IPAPGothic', sans-serif" font-size="22" font-weight="normal" fill="#61738A" text-anchor="middle">待受側（Peripheral）</text>
+<rect x="448.0" y="150.0" width="134.0" height="52" rx="12" fill="#EEF3FA" stroke="#C9D6E6" stroke-width="1.5"/>
+<text x="515.0" y="185.0" font-family="'Noto Sans CJK JP', 'IPAPGothic', sans-serif" font-size="26" font-weight="500" fill="#2A3B52" text-anchor="middle">受信待ち</text>
+<text x="360.0" y="250.0" font-family="'Noto Sans CJK JP', 'IPAPGothic', sans-serif" font-size="28" font-weight="700" fill="#145FAF" text-anchor="middle">データ送信要求</text>
+<text x="360.0" y="282.0" font-family="'Noto Sans CJK JP', 'IPAPGothic', sans-serif" font-size="26" font-weight="normal" fill="#145FAF" text-anchor="middle">入力データ不正</text>
+<text x="360.0" y="314.0" font-family="'Noto Sans CJK JP', 'IPAPGothic', sans-serif" font-size="26" font-weight="normal" fill="#145FAF" text-anchor="middle">Seq=0x35</text>
+<line x1="211" y1="326" x2="507" y2="352" stroke="#146ACD" stroke-width="3" stroke-linecap="round" marker-end="url(#ah-req)"/>
+<text x="360.0" y="404.0" font-family="'Noto Sans CJK JP', 'IPAPGothic', sans-serif" font-size="28" font-weight="700" fill="#23744A" text-anchor="middle">受信確認</text>
+<text x="360.0" y="436.0" font-family="'Noto Sans CJK JP', 'IPAPGothic', sans-serif" font-size="26" font-weight="normal" fill="#23744A" text-anchor="middle">Seq=0x35</text>
+<line x1="509" y1="448" x2="213" y2="474" stroke="#2E8B57" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 7" marker-end="url(#ah-ack)"/>
+<rect x="396.0" y="496.0" width="238.0" height="52" rx="12" fill="#FDECEA" stroke="#F3B6AE" stroke-width="1.5"/>
+<text x="515.0" y="531.0" font-family="'Noto Sans CJK JP', 'IPAPGothic', sans-serif" font-size="26" font-weight="500" fill="#B3261E" text-anchor="middle">不正データと判定</text>
+<rect x="396.0" y="566.0" width="238.0" height="86" rx="12" fill="#EEF3FA" stroke="#C9D6E6" stroke-width="1.5"/>
+<text x="515.0" y="601.0" font-family="'Noto Sans CJK JP', 'IPAPGothic', sans-serif" font-size="26" font-weight="500" fill="#2A3B52" text-anchor="middle">データ送信応答は</text>
+<text x="515.0" y="635.0" font-family="'Noto Sans CJK JP', 'IPAPGothic', sans-serif" font-size="26" font-weight="500" fill="#2A3B52" text-anchor="middle">送信しない</text>
+<rect x="409.0" y="670.0" width="212.0" height="52" rx="12" fill="#FDECEA" stroke="#F3B6AE" stroke-width="1.5"/>
+<text x="515.0" y="705.0" font-family="'Noto Sans CJK JP', 'IPAPGothic', sans-serif" font-size="26" font-weight="500" fill="#B3261E" text-anchor="middle">不正データ通知</text>
+<rect x="409.0" y="740.0" width="212.0" height="86" rx="12" fill="#EEF3FA" stroke="#C9D6E6" stroke-width="1.5"/>
+<text x="515.0" y="775.0" font-family="'Noto Sans CJK JP', 'IPAPGothic', sans-serif" font-size="26" font-weight="500" fill="#2A3B52" text-anchor="middle">OK操作後、</text>
+<text x="515.0" y="809.0" font-family="'Noto Sans CJK JP', 'IPAPGothic', sans-serif" font-size="26" font-weight="500" fill="#2A3B52" text-anchor="middle">受信待ちを継続</text>
+<rect x="99.0" y="874.0" width="212.0" height="86" rx="12" fill="#FDECEA" stroke="#F3B6AE" stroke-width="1.5"/>
+<text x="205.0" y="909.0" font-family="'Noto Sans CJK JP', 'IPAPGothic', sans-serif" font-size="26" font-weight="500" fill="#B3261E" text-anchor="middle">15秒経過</text>
+<text x="205.0" y="943.0" font-family="'Noto Sans CJK JP', 'IPAPGothic', sans-serif" font-size="26" font-weight="500" fill="#B3261E" text-anchor="middle">データ送信失敗</text>
+<rect x="165" y="978" width="390" height="46" rx="23" fill="#F1F4F8" stroke="#C9D6E6" stroke-width="1.5"/>
+<text x="360.0" y="1010.0" font-family="'Noto Sans CJK JP', 'IPAPGothic', sans-serif" font-size="26" font-weight="500" fill="#4A5D73" text-anchor="middle">Bluetooth接続維持</text>
+</svg>
